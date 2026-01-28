@@ -1,1 +1,14 @@
-spring.application.name=ProductClean
+spring:
+  application:
+      name: ProductClean
+  datasource:
+    url: jdbc:postgresql://localhost:5432/productclean
+    username: postgres
+    password: postgres
+    driver-class-name: org.postgresql.Driver
+
+  jpa:
+    show-sql: true
+
+    flyway:
+      enabled: true
